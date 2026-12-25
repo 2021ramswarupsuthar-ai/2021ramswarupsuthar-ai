@@ -23,8 +23,10 @@ I use AI coding tools for the web projects.
 
 ## Tools and experience
 
+<p>
 <img src="assets/tools.png" width="412" alt="Tools. Reporting: Power BI, DAX, Excel, Power Query. Analysis: SQL, Python, Pandas, NumPy. Databases: SQL Server, MySQL, PostgreSQL. Automation and AI: Iris, Google Apps Script, n8n, WhatsApp Cloud API, LLM APIs. Development: FastAPI, Streamlit, Java, Spring Boot, JavaScript, Git. Learning now: React, Go, Angular.">
 <img src="assets/experience.png" width="412" alt="Experience. October 2026 to now: Data Analyst, FLO, Jaipur. April to October 2026: Operations Customer Expert, Teleperformance, Jaipur. October 2025 to April 2026: Data Analyst Trainer, part-time, Technoglobe, Jaipur. July to September 2024: Web Development Intern, Mitash Digital, remote. April 2022 to June 2024: E-Commerce Support Executive, RAAZWOOD. 2025: M.Sc. in Information Technology.">
+</p>
 
 <details>
 <summary>Projects, tools and experience as text</summary>
