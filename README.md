@@ -2,7 +2,10 @@
 
 I am a Data Analyst at FLO, a fashion company in Jaipur, India. I clean data from Google Sheets, ERP and accounting systems and turn it into dashboards and MIS reports that management uses. I also automate the routine work around it: WhatsApp alerts, daily messages and an AI assistant that answers questions about the data.
 
+<p>
 <a href="https://www.linkedin.com/in/ramswarup-suthar-98v/"><img src="assets/linkedin.png" height="46" alt="Connect on LinkedIn"></a>
+<a href="https://github.com/2021ramswarupsuthar-ai/2021ramswarupsuthar-ai/raw/main/Ramswarup_Suthar_Resume.pdf"><img src="assets/resume.png" height="46" alt="Download my resume (PDF)"></a>
+</p>
 
 ## The pipeline behind our dashboard
 
@@ -12,7 +15,7 @@ I work on this dashboard with a small team at FLO. The code is private, so this 
 
 ## Projects
 
-<a href="https://www.linkedin.com/feed/update/urn:li:activity:7414746493082873856/"><img src="assets/card-spotify.png" width="412" alt="Spotify Top 50 dashboard: artists, songs and popularity in an interactive four-page Power BI report. Watch the demo on LinkedIn."></a>
+<a href="https://github.com/2021ramswarupsuthar-ai/spotify-top-50-dashboard"><img src="assets/card-spotify.png" width="412" alt="Spotify Top 50 dashboard: artists, songs and popularity in an interactive four-page Power BI report. View the project."></a>
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7443243566597869568/"><img src="assets/card-marks.png" width="412" alt="Student marks prediction: linear regression in Python that predicts marks from study hours, sleep and practice sessions. Read the post on LinkedIn."></a>
 <img src="assets/card-whatsapp.png" width="412" alt="WhatsApp Marketing Manager: sends campaigns to customers who agreed to get them, then tracks and reports delivery. Python, Streamlit, PostgreSQL. Private code.">
 <img src="assets/card-printdesk.png" width="412" alt="FLO Print Desk: prints PDFs and photos on the office printer from any phone or laptop, one job at a time. React, Node.js, PostgreSQL, Python. Internal tool.">
@@ -33,7 +36,7 @@ I use AI coding tools for the web projects.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Spotify Top 50 dashboard](https://www.linkedin.com/feed/update/urn:li:activity:7414746493082873856/) | Shows artists, songs and popularity in an interactive four-page report. | Power BI, DAX |
+| [Spotify Top 50 dashboard](https://github.com/2021ramswarupsuthar-ai/spotify-top-50-dashboard) | Shows artists, songs and popularity in an interactive four-page report. | Power BI, DAX |
 | [Student marks prediction](https://www.linkedin.com/feed/update/urn:li:activity:7443243566597869568/) | Predicts marks from study hours, sleep and practice sessions with linear regression. | Python, scikit-learn, Matplotlib |
 | WhatsApp Marketing Manager (private) | Sends campaigns through the official WhatsApp Cloud API to customers who agreed to receive them, then tracks delivery and reports on it. | Python, Streamlit, PostgreSQL |
 | FLO Print Desk | Prints PDFs and photos on the office printer from any phone or laptop. Jobs wait in an online queue and a small agent on the office PC prints them. | React, Node.js, PostgreSQL, Python |
