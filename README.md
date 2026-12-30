@@ -58,7 +58,8 @@ I use AI coding tools for the web projects.
 | Apr 2026 to Oct 2026 | Operations Customer Expert, Teleperformance, Jaipur |
 | Oct 2025 to Apr 2026 | Data Analyst Trainer (part-time), Technoglobe, Jaipur |
 | Jul 2024 to Sep 2024 | Web Development Intern, Mitash Digital (remote) |
-| Apr 2022 to Jun 2024 | E-Commerce Support Executive, RAAZWOOD |
-| 2025 | M.Sc. in Information Technology |
+| Apr 2022 to Jun 2024 | E-Commerce Support Executive, Krishana Art Palace (RAAZWOOD), Churu |
+| 2023 to 2025 | M.Sc. in Information Technology, S.S. Jain Subodh PG College, Jaipur |
+| 2020 to 2023 | B.Sc. in Mathematics, S.S. Jain Subodh PG College, Jaipur |
 
 </details>
